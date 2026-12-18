@@ -1,7 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Fish Hunt">
-  <rect width="48" height="48" rx="12" fill="#0B4F5A"/>
-  <path d="M5 24C12 13 27 13 34 24C27 35 12 35 5 24Z" fill="#FFFFFF"/>
-  <path d="M33 24L43 15Q40 24 43 33Z" fill="#FFFFFF"/>
-  <path d="M20 16.5Q23.5 24 20 31.5" fill="none" stroke="#0B4F5A" stroke-width="2" stroke-linecap="round"/>
-  <circle cx="12.5" cy="22.5" r="2.4" fill="#F2603A"/>
-</svg>
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" width="48" height="48" role="img" aria-label="Fish Hunt"><rect width="48" height="48" rx="12" fill="#0B4F5A"/><path d="M30 14V29a9 9 0 0 1-18 0V20" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 20l5.2 4.6" fill="none" stroke="#FFFFFF" stroke-width="3.8" stroke-linecap="round"/><circle cx="30" cy="9.5" r="3.8" fill="#F2603A"/></svg>
